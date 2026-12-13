@@ -31,17 +31,14 @@
   --shadow: 0 20px 40px -30px rgba(13, 23, 20, 0.45);
 }
 
-/* 모눈종이 배경 */
-.lab-hero,
-.section--cream,
-.section--lab,
-.section--dark {
+/* 모눈종이 배경 — 어두운 연구 현장 섹션에만 */
+.section--lab {
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 32px 32px;
 }
-.section--dark { --grid: var(--grid-ink); }
+.section--lab { --grid: var(--grid-ink); }
 
 /* ---------- 공통 ---------- */
 h1, h2, h3, h4 { letter-spacing: -0.03em; }
@@ -60,20 +57,8 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; }
   border-radius: 3px; padding: 5px 10px;
 }
 
-/* 섹션 번호 라벨: 01, 02 … (main 안의 .section 순서대로 자동) */
-main { counter-reset: sec; }
-main > .section { counter-increment: sec; }
-.eyebrow {
-  font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: 0.16em;
-}
-.section .eyebrow::before,
-.section-head--center .eyebrow::before {
-  content: counter(sec, decimal-leading-zero);
-  display: inline-block; width: auto; height: auto; background: none;
-  padding: 1px 7px; border: 1px solid currentColor; border-radius: 3px;
-  font-size: 11.5px; letter-spacing: 0.06em; line-height: 1.6;
-}
-.section--dark .eyebrow { color: var(--signal); }
+.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.eyebrow::before { display: none; }
 
 /* 섹션 머리: 왼쪽 정렬 보고서형 (제목 왼쪽 · 설명 오른쪽) */
 .section-head,
@@ -83,7 +68,6 @@ main > .section { counter-increment: sec; }
   column-gap: clamp(32px, 6vw, 96px); align-items: end;
   padding-top: 22px; border-top: 1px solid var(--ink);
 }
-.section-head .eyebrow,
 .section-head .h2 { grid-column: 1; }
 .section-head .lead { grid-column: 2; grid-row: 1 / span 2; margin: 0; align-self: end; }
 .section--dark .section-head { border-top-color: rgba(255, 255, 255, 0.35); }
@@ -108,10 +92,6 @@ main > .section { counter-increment: sec; }
   padding-block: clamp(48px, 7vw, 96px);
 }
 .lab-hero .eyebrow { color: var(--green-text); }
-.lab-hero .eyebrow::before {
-  width: 8px; height: 8px; border-radius: 50%; background: var(--green);
-  box-shadow: 0 0 0 4px var(--green-soft);
-}
 .lab-hero h1 { font-size: clamp(36px, 4.5vw, 58px); font-weight: 800; line-height: 1.14; letter-spacing: -0.04em; }
 .lab-hero h1 em { font-style: normal; color: var(--green); }
 .lab-hero .lead { margin: 22px 0 32px; max-width: 560px; }
@@ -224,11 +204,6 @@ main > .section { counter-increment: sec; }
 /* ---------- 카드류: 각진 모서리 · 모노 라벨 ---------- */
 .tech-card, .stage, .biz-card, .partner-group, .compare { border-radius: var(--radius); }
 .tech-card:hover, .biz-card:hover { transform: none; box-shadow: var(--shadow); border-color: #c5d1cc; }
-.tech-card .icon { border-radius: var(--radius-sm); border: 1px solid #cfe3d8; }
-.tech-card .num {
-  top: 24px; right: 24px; font-family: var(--mono); font-size: 12px; font-weight: 500;
-  color: var(--muted); padding: 2px 8px; border: 1px solid var(--line); border-radius: 3px;
-}
 .value-grid .tech-card h4 .kicker { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.02em; }
 .value-sub .num, .stage .label { font-family: var(--mono); font-weight: 500; }
 .stage .focus span { font-family: var(--mono); font-size: 12px; border-radius: 3px; border: 1px solid var(--line); background: #fff; }
@@ -265,12 +240,7 @@ main > .section { counter-increment: sec; }
    움직임 (assets/js/lab.js 와 함께) — '동작 줄이기' 설정이면 style.css가 모두 끕니다
    ========================================================= */
 
-/* 히어로: 상태 점 맥박 + 사진 위를 지나가는 스캔 빛 */
-.lab-hero .eyebrow::before { animation: pulse 2.4s ease-out infinite; }
-@keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(10, 125, 80, 0.45); }
-  100% { box-shadow: 0 0 0 10px rgba(10, 125, 80, 0); }
-}
+/* 히어로: 사진 위를 지나가는 스캔 빛 */
 .hero-photo::after {
   content: ""; position: absolute; left: 14px; right: 14px; top: 14px; height: 18%;
   pointer-events: none; opacity: 0;

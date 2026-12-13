@@ -17,7 +17,7 @@ assets/
   js/main.js         메뉴·스크롤 효과·config 값 채우기
   img/mark.svg             AI팜테크 로고 마크 (파비콘 겸용)
   img/meongsam-mark.svg    멍삼연구소 로고 마크
-  img/meongsam-dog.svg     멍삼연구소 강아지 일러스트
+  img/meongsam-*.jpg       멍삼연구소 강아지 사진 (Unsplash 무료 이미지, 아래 '사진 출처')
   img/og-image.png         공유용 대표 이미지 (카카오톡·SNS 미리보기, 1200×630)
 robots.txt  sitemap.xml  llms.txt   검색엔진·AI 크롤러용 (GEO)
 ```
@@ -49,8 +49,8 @@ python -m http.server 8790 --directory C:/Users/dygks/ai-farm-tech-web
 
 ## 사진 출처
 
-`assets/img/lab-*.jpg`는 Unsplash 라이선스(상업적 사용 가능, 출처 표기 의무 없음) 이미지입니다.
-실제 연구원 사진을 찍으면 **같은 파일명으로 덮어쓰기**만 하면 됩니다.
+`assets/img/lab-*.jpg`, `assets/img/meongsam-*.jpg`는 Unsplash 라이선스(상업적 사용 가능, 출처 표기 의무 없음) 이미지입니다.
+실제 사진(연구원·제품·강아지)을 찍으면 **같은 파일명으로 덮어쓰기**만 하면 됩니다.
 
 | 파일 | 원본 |
 |---|---|
@@ -59,6 +59,9 @@ python -m http.server 8790 --directory C:/Users/dygks/ai-farm-tech-web
 | lab-chamber.jpg | https://images.unsplash.com/photo-1597765654576-f23f48b956ad |
 | lab-sample.jpg | https://images.unsplash.com/photo-1760074032615-2e35d8c5e5ae |
 | lab-bench.jpg | https://unsplash.com/photos/8yS04veb1TQ |
+| meongsam-hero.jpg | https://unsplash.com/photos/lXN7aUttGTg |
+| meongsam-story.jpg | https://unsplash.com/photos/dpb-qhtcA0A |
+| meongsam-bowl.jpg | https://unsplash.com/photos/4amQU28yNyg |
 
 ## 배포 메모
 
