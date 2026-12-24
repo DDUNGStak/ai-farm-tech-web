@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>뿌리에 양분을 뿌려 키우는 분무경(에어로포닉스), 원리와 약점 | AI팜테크</title>
+  <meta name="description" content="분무경이 다른 수경재배와 어떻게 다른지, 양액의 EC와 pH는 무엇인지, 정전과 노즐 막힘 같은 약점은 무엇인지 인삼 연구와 정부 고시를 찾아 정리했습니다.">
+  <link rel="canonical" href="https://ai-farm-tech.com/articles/aeroponics/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI팜테크">
+  <meta property="og:title" content="뿌리에 양분을 뿌려 키우는 분무경(에어로포닉스), 원리와 약점">
+  <meta property="og:description" content="분무경이 다른 수경재배와 어떻게 다른지, 양액의 EC와 pH는 무엇인지, 정전과 노즐 막힘 같은 약점은 무엇인지 인삼 연구와 정부 고시를 찾아 정리했습니다.">
+  <meta property="og:url" content="https://ai-farm-tech.com/articles/aeroponics/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://ai-farm-tech.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI팜테크, 인삼 한 뿌리를 선으로 그린 그림">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../assets/img/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <style>
+    .legal { max-width: 760px; }
+    .legal h1 { font-size: clamp(30px, 4.4vw, 44px); font-weight: 800; }
+    .legal h2 { font-size: 21px; font-weight: 800; margin: 44px 0 12px; }
+    .legal p, .legal li { font-size: 16.5px; line-height: 1.8; }
+    .legal p { margin: 10px 0 0; }
+    .legal ul { margin: 10px 0 0; padding-left: 20px; list-style: disc; }
+    .legal li + li { margin-top: 6px; }
+    .legal a { color: var(--green-text); text-decoration: underline; text-underline-offset: 3px; }
+    .legal .when { color: var(--muted); font-size: 15px; margin-top: 14px; }
+    .legal dl { margin: 12px 0 0; }
+    .legal dt { font-weight: 700; margin-top: 16px; }
+    .legal dd { margin: 4px 0 0; font-size: 16px; line-height: 1.75; color: var(--muted); }
+    .legal .src { font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+    .legal .list h2 { margin-top: 32px; }
+    .legal .compare-scroll { margin-top: 18px; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"뿌리에 양분을 뿌려 키우는 분무경(에어로포닉스), 원리와 약점","description":"분무경이 다른 수경재배와 어떻게 다른지, 양액의 EC와 pH는 무엇인지, 정전과 노즐 막힘 같은 약점은 무엇인지 인삼 연구와 정부 고시를 찾아 정리했습니다.","inLanguage":"ko-KR","image":"https://ai-farm-tech.com/assets/img/og-image.png","datePublished":"2026-12-24","dateModified":"2026-12-24","mainEntityOfPage":"https://ai-farm-tech.com/articles/aeroponics/","author":{"@id":"https://ai-farm-tech.com/#organization","@type":"Organization","name":"AI팜테크"},"publisher":{"@id":"https://ai-farm-tech.com/#organization","@type":"Organization","name":"AI팜테크"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../" aria-label="AI팜테크 홈">
+        <img src="../../assets/img/mark.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name"><b>AI</b>팜테크</span>
+          <span class="brand-sub">AI FARM TECH</span>
+        </span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="주 메뉴">
+        <a href="../../">홈</a>
+        <a href="../../articles/">인삼 이야기</a>
+        <a href="../../meongsam/">멍삼연구소</a>
+        <a class="nav-cta" href="../../#contact">도입 상담</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="메뉴 열기"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <article class="legal">
+          <h1>뿌리에 양분을 뿌려 키우는 분무경(에어로포닉스), 원리와 약점</h1>
+          <p class="when">AI팜테크 · 2026년 12월 24일</p>
+
+          <h2>수경재배는 뿌리를 두는 곳에 따라 나뉩니다</h2>
+          <p>수경재배는 흙 대신 물에 녹인 양분으로 작물을 키우는 방법입니다. 양분을 녹인 물을 양액 또는 배양액이라고 부릅니다. 뿌리를 어디에 두고 양액을 어떻게 주느냐에 따라 방식이 나뉩니다. 아래 표는 그 가운데 네 가지를 비교한 것입니다. 양액을 채웠다가 빼는 방식처럼 표에 없는 것도 있습니다.</p>
+          <div class="compare-scroll">
+            <table class="compare-table">
+              <thead><tr><th scope="col">방식</th><th scope="col">뿌리가 있는 곳</th><th scope="col">양액을 주는 법</th><th scope="col">먼저 살필 점</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">고형배지경(배지경)</th><td data-label="뿌리가 있는 곳">펄라이트, 피트모스 같은 배지 속</td><td data-label="양액을 주는 법">점적 노즐이나 관으로 공급합니다</td><td data-label="먼저 살필 점">배지가 적으면 온도와 수분이 빨리 변합니다</td></tr>
+                <tr><th scope="row">담액수경</th><td data-label="뿌리가 있는 곳">양액 속</td><td data-label="양액을 주는 법">뿌리가 잠기게 담고 산소를 넣어 줍니다</td><td data-label="먼저 살필 점">물속 산소가 모자라면 뿌리에 병이 나기 쉽습니다</td></tr>
+                <tr><th scope="row">박막경(NFT)</th><td data-label="뿌리가 있는 곳">기울어진 통로 안</td><td data-label="양액을 주는 법">얇은 물막으로 흘려보냅니다</td><td data-label="먼저 살필 점">흐름이 멈추면 뿌리가 마릅니다</td></tr>
+                <tr><th scope="row">분무경(에어로포닉스)</th><td data-label="뿌리가 있는 곳">배지가 없는 통 안의 공중</td><td data-label="양액을 주는 법">시간 간격을 두고 뿌리에 직접 뿌립니다</td><td data-label="먼저 살필 점">분무가 멈추면 뿌리가 빨리 마릅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>인삼에는 따로 정해 둔 기준이 있습니다. 농림축산식품부 고시 「인삼 수경재배 방법 및 화학비료 사용 기준」은 배지경, 분무경, 담액수경을 하나씩 정의합니다. 이를 변형하거나 비슷하게 만든 방법도 종류에 넣습니다. 박막경은 이 고시에 이름이 따로 나오지 않습니다.</p>
+
+          <h2>뿌리고, 쉬고, 다시 뿌립니다</h2>
+          <p>분무경은 펌프로 양액을 밀어 노즐에서 작은 물방울로 내보냅니다. 물방울은 뿌리에 닿아 얇은 물막을 만듭니다. 분무가 쉬는 동안 뿌리는 공기와 닿습니다. 물과 양분, 산소를 번갈아 주는 셈입니다.</p>
+          <p>노즐과 뿌리를 관찰한 한 실험에서는 분무를 시작하고 2초 만에 뿌리에 물막이 생겼습니다. 4초째에는 물이 큰 방울로 뭉쳐 떨어졌습니다. 양액 대신 물을 쓴 실험입니다. 오래 뿌린다고 그 물이 모두 뿌리에 남지는 않습니다.</p>
+          <p>분무 간격에 정해진 답은 없습니다. 농촌진흥청 연구진은 온실에서 인삼을 키우며 낮에는 10분마다, 밤에는 30분마다 30초씩 뿌렸습니다. 더운 여름 낮에는 5분마다로 간격을 줄였습니다. 새싹 인삼을 20°C의 실험 장치에서 키운 다른 연구는 2분 뿌리고 58분 쉬었습니다. 이 연구가 뿌린 것은 일반 양액이 아니라 플라스마로 처리한 물과 순수한 물입니다. 온도와 빛, 장치, 키우는 목적이 다르면 간격도 달라집니다.</p>
+
+          <h2>EC는 양분의 진하기, pH는 산성의 정도입니다</h2>
+          <p>EC는 전기전도도입니다. 물에 녹은 염류가 많을수록 전기가 잘 통하는 성질을 이용해 양액의 진하기를 가늠합니다. 단위는 dS/m나 mS/cm를 쓰며 두 단위의 크기는 같습니다. EC가 너무 낮으면 양분이 모자랄 수 있고, 너무 높으면 뿌리가 상할 수 있습니다.</p>
+          <p>EC는 녹아 있는 염류의 총량만 보여 줍니다. 나트륨처럼 양분 노릇을 하지 않는 성분이 많아도 값이 올라갑니다. 어떤 양분이 얼마나 들었는지는 양액을 따로 분석해야 알 수 있습니다.</p>
+          <p>pH는 산성과 알칼리성을 0에서 14까지로 나타냅니다. 7이 중성이고, 작을수록 산성입니다. 같은 양분이 들어 있어도 pH가 맞지 않으면 뿌리가 잘 흡수하지 못합니다.</p>
+          <p>앞의 고시는 인삼 수경재배의 알맞은 배양액 농도를 EC 0.6~1.0dS/m로 권장합니다. 양분을 섞기 전의 물은 pH 5.0~7.5, EC 0.2dS/m 이하여야 합니다. 재배를 시작하기 전에 수질을 분석하는 것도 필수 기준입니다.</p>
+          <p>측정값은 센서가 정확할 때만 믿을 수 있습니다. 농사로에 실린 농촌진흥청 영상은 기존 EC 센서를 한 달에 한 번 교정해야 했다고 설명합니다.</p>
+
+          <h2>좋은 점은 공기와 공간에서 나옵니다</h2>
+          <p>첫째는 산소입니다. 뿌리가 물에 잠겨 있지 않아 공기와 닿는 시간이 깁니다. 미국 플로리다대학교 농업지도 자료도 분무경의 장점으로 산소 공급과 양분 흡수를 꼽습니다.</p>
+          <p>둘째는 배지가 없다는 점입니다. 배지를 채우고 소독하고 바꾸는 일이 줄어듭니다.</p>
+          <p>셋째는 공간입니다. 국제감자센터의 분무경 안내서는 온실의 높이를 활용할 수 있다고 설명합니다. 씨감자 수확이 기존 방식보다 늘 수 있다고도 적습니다. 다만 감자에는 감자만의 사정이 있습니다. 기존 방식은 마지막에 한 번 거두지만, 분무경에서는 키우는 동안 작은 덩이줄기를 여러 번 나누어 거둡니다. 그 결과를 인삼 뿌리에 그대로 옮겨 말할 수는 없습니다.</p>
+
+          <h2>약점은 멈춤, 막힘, 번짐입니다</h2>
+          <p>정전은 큰 위험입니다. 분무경에는 물을 머금어 줄 배지가 없습니다. 국제감자센터 안내서는 정전이 길어지면 한 번의 재배를 모두 잃을 수 있다고 경고합니다. 비상 발전기를 늘 준비하고, 전기 없이 한 시간을 넘기지 말라고 권합니다. 감자를 기준으로 한 말이며, 더운 낮에는 특히 조심하라고 합니다.</p>
+          <p>노즐도 막힙니다. 양액의 염류는 필터와 노즐에 쌓입니다. 노즐 하나가 막히면 그 옆의 작물이 시들 수 있습니다. 물을 걸러 쓰고, 필터와 노즐을 정해진 때에 씻어야 합니다.</p>
+          <p>물방울 크기도 살펴야 합니다. 상추를 키운 2021년 연구는 물방울이 크면 뿌리가 쓸 산소가 줄 수 있다는 설명을 소개합니다. 너무 작으면 뿌리털은 많아져도 곁뿌리가 잘 생기지 않을 수 있다고 합니다. 이 연구는 평균 4.89~26.35µm의 물방울을 내는 노즐 네 가지를 비교했습니다. 수확량은 11.24µm 노즐에서 가장 많았고, 4.89µm 노즐에서 가장 적었습니다. 다만 노즐마다 물방울을 만드는 방식도 달라서 크기만의 차이로 볼 수는 없습니다. 상추에서 나온 값이라 인삼의 기준으로 쓸 수도 없습니다.</p>
+          <p>흙이 없어도 병은 생깁니다. 국제감자센터 안내서는 뿌리 병원균이 한 번 들어오면 모든 재배 상자로 쉽게 퍼진다고 적습니다. 상추의 뿌리썩음병을 다룬 미국 버지니아공대 자료도 같은 양액을 돌려쓰면 병원균이 양액을 타고 옮겨 간다고 설명합니다. 배관 안에 생긴 미생물 막은 병원균을 소독약으로부터 가려 줍니다. 온도가 20~30°C이면 병이 더 빨리 번지는데, 여름에는 양액도 이 온도까지 오르기 쉽습니다.</p>
+          <p>인삼 수경재배 고시는 쓰고 남은 양액을 다시 쓰는 것을 원칙으로 합니다. 물과 비료를 아끼고 오염을 막는 방법이지만, 그만큼 양액 살균이 중요해집니다. 농사로도 양액을 순환해 쓸 때는 살균해야 한다고 안내합니다.</p>
+
+          <h2>인삼 연구에서 나온 결과</h2>
+          <p>농촌진흥청 연구진은 2009년 4월부터 8월까지 충북 음성의 온실에서 인삼을 분무경으로 키웠습니다. 무게 0.7~0.8g인 1년생 묘삼을 2단 재배대에 심고 120일 뒤에 거두었습니다. 양액은 EC 0.6~0.8dS/m, pH 6.0 안팎으로 맞추고 온도는 21°C 정도로 관리했습니다.</p>
+          <p>위층과 아래층의 결과가 달랐습니다. 더 밝고 따뜻한 위층에서는 뿌리가 평균 5.9g, 아래층에서는 5.2g이었습니다. 잎과 줄기는 아래층에서 더 잘 자랐습니다. 천연물 활성제 네 가지를 각각 준 묶음과 주지 않은 묶음을 합친 평균입니다. 층을 쌓아 키울 때는 층마다 빛과 온도를 따로 살펴야 한다는 뜻입니다.</p>
+          <p>분무경이 아닌 수경재배 연구도 두 편 살펴보았습니다. 2년생 인삼을 키운 2016년 연구에서 생육 초기에는 pH와 EC가 낮은 쪽의 뿌리가 더 무거웠습니다. 초기에서 중기 사이의 무게 증가율은 pH와 EC가 높은 쪽이 더 컸습니다. 처리 135일 뒤 뿌리의 진세노사이드 총량은 EC 1.23dS/m에서 가장 높았습니다. 연구진은 생육 단계와 쓰려는 부위에 맞춰 양액을 조절해야 한다고 보았습니다.</p>
+          <p>2018년 연구는 수확 시기를 비교했습니다. 1년생 묘삼을 옮겨 심고 30일부터 150일까지 다섯 번 비교했을 때, 무게와 진세노사이드 함량은 120일에 가장 높았습니다.</p>
+          <p>이 두 연구는 초록과 공개된 목차만 확인했습니다. 2018년 연구는 상토에 양액을 주어 키웠고, 2016년 연구의 목차에도 상토 분석이 들어 있습니다. 그래서 분무경에서도 같은 결과가 나온다고 말할 수는 없습니다.</p>
+
+          <h2>아직 알 수 없는 것도 있습니다</h2>
+          <p>여기서 살펴본 인삼 연구는 25일에서 150일 사이의 결과를 다룹니다. 앞의 고시도 인삼 수경재배를 단기간에 재배하는 방법으로 정의합니다. 분무경으로 몇 해를 키운 뿌리가 어떻게 되는지는 이 자료로 알 수 없습니다.</p>
+          <p>인삼에 알맞은 물방울 크기도 이 자료에는 나오지 않습니다. 앞의 농촌진흥청 분무경 연구는 노즐의 압력과 분무량을 적었지만 물방울 크기는 적지 않았습니다.</p>
+          <p>AI팜테크가 내건 재배 기간과 성분 수치도 목표입니다. 위 연구들이 그 목표를 대신 증명해 주지는 않습니다.</p>
+
+          <h2>재배 시설을 직접 볼 때 물어볼 것</h2>
+          <p>정전: 전기가 끊기면 무엇이 몇 분 안에 켜지는지 묻습니다. 실제로 시험해 본 기록과 예비 펌프가 있는지도 확인합니다.</p>
+          <p>노즐과 필터: 얼마나 자주 씻는지, 막힌 노즐을 어떻게 찾아내는지 묻습니다.</p>
+          <p>물과 양액: 원수의 수질 분석표와 EC·pH 기록을 봅니다. 센서를 마지막으로 교정한 날짜도 함께 봅니다.</p>
+          <p>병 관리: 남은 양액을 다시 쓰는지, 어떤 방법으로 살균하는지 묻습니다. 한 구역에 병이 생겼을 때 양액을 따로 끊을 수 있는지도 중요합니다.</p>
+          <p>온도와 빛: 한여름의 양액 온도 기록을 봅니다. 여러 단으로 쌓았다면 맨 위와 맨 아래의 빛과 온도를 비교합니다.</p>
+          <p>성과 수치: 몇 년생 묘삼을 며칠 키운 결과인지 묻습니다. 뿌리와 잎 가운데 어느 부위를 쟀는지, 무엇과 비교했는지도 확인합니다. 이 조건이 빠진 수치는 서로 비교하기 어렵습니다.</p>
+
+          <h2>참고한 자료</h2>
+          <ul class="src">
+            <li><a href="https://www.law.go.kr/행정규칙/인삼수경재배방법및화학비료사용기준" target="_blank" rel="noopener">인삼 수경재배 방법 및 화학비료 사용 기준 (농림축산식품부고시 제2020-6호), 국가법령정보센터</a></li>
+            <li><a href="https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?bylSeq=2046917&amp;admRulSeq=2100000186174&amp;viewerPopYn=Y" target="_blank" rel="noopener">위 고시의 [별표] 인삼 수경재배 방법 및 화학비료 사용 기준, 국가법령정보센터</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO201229664766687.pdf" target="_blank" rel="noopener">Effects of Natural Bioactive Products on the Growth and Ginsenoside Contents of Panax ginseng Cultured in an Aeroponic System, Journal of Ginseng Research 36(4), 2012 (농촌진흥청 국립원예특작과학원)</a></li>
+            <li><a href="https://www.nature.com/articles/s41598-021-82487-8" target="_blank" rel="noopener">Growth and bioactive phytochemicals of Panax ginseng sprouts grown in an aeroponic system using plasma-treated water as the nitrogen source, Scientific Reports 11, 2021</a></li>
+            <li><a href="https://db.koreascholar.com/Article/Detail/315928" target="_blank" rel="noopener">수경재배 양액조건이 2년생 인삼의 생육 및 진세노사이드 함량에 미치는 영향, 한국약용작물학회지 24(3), 2016 (초록과 목차)</a></li>
+            <li><a href="https://koreascience.or.kr/article/JAKO201810063225694.page" target="_blank" rel="noopener">수경재배 시 1년생 묘삼 이식 후 경과일수에 따른 인삼의 생육 및 Ginsenoside 함량, 한국약용작물학회지 26(6), 2018 (초록)</a></li>
+            <li><a href="https://cipotato.org/wp-content/uploads/2014/08/005447.pdf" target="_blank" rel="noopener">Manual on quality seed potato production using aeroponics, International Potato Center(국제감자센터), 2010</a></li>
+            <li><a href="https://blogs.ifas.ufl.edu/collierco/2025/05/16/hydroponic-production-methods/" target="_blank" rel="noopener">Hydroponic Production Methods-Part 1, University of Florida IFAS Extension Collier County, 2025</a></li>
+            <li><a href="https://www.mdpi.com/2073-4395/11/1/97" target="_blank" rel="noopener">Influence of Atomization Nozzles and Spraying Intervals on Growth, Biomass Yield, and Nutrient Uptake of Butter-Head Lettuce under Aeroponics System, Agronomy 11(1), 97, 2021</a></li>
+            <li><a href="https://arxiv.org/pdf/2202.08773" target="_blank" rel="noopener">Experimental observations on interaction between a root and droplets in relation to aeroponic agriculture, arXiv 2202.08773 (공개 원고)</a></li>
+            <li><a href="https://www.pubs.ext.vt.edu/SPES/spes-834-pythium-root-rot-in-hydroponic-lettuce-identification-prevention-and-management.html" target="_blank" rel="noopener">Pythium Root Rot in Hydroponic Lettuce: Identification, Prevention, and Management (SPES-834), Virginia Cooperative Extension</a></li>
+            <li><a href="https://ccd.uky.edu/sites/default/files/2025-06/ccd-ta-01_monitoring-ph-ec.pdf" target="_blank" rel="noopener">Monitoring pH and EC in Greenhouse Production (CCD-TA-01), University of Kentucky, 2025</a></li>
+            <li><a href="https://www.ncagr.gov/divisions/agronomic-services/solution-analysis/growers/understand-your-report" target="_blank" rel="noopener">Understand Your Solution Report, North Carolina Department of Agriculture &amp; Consumer Services</a></li>
+            <li><a href="https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?mvpNo=563" target="_blank" rel="noopener">수경재배 배양액 관리, 농사로 농영상, 2011</a></li>
+            <li><a href="https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?mvpNo=3650" target="_blank" rel="noopener">지능형 양액제어 기술 소개, 농사로 농영상, 2025</a></li>
+            <li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156073713" target="_blank" rel="noopener">소득 올리는 새로운 인삼 수경 재배법 제시, 농촌진흥청 보도자료, 2015</a></li>
+          </ul>
+
+          <h2>이어서 읽기</h2>
+          <ul>
+            <li><a href="../ginsenoside/">진세노사이드와 HPLC 분석표 읽는 법</a></li>
+            <li><a href="../replant/">인삼은 왜 같은 밭에 다시 심기 어려울까</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="../../" aria-label="AI팜테크 홈">
+          <img src="../../assets/img/mark.svg" alt="" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-name"><b>AI</b>팜테크</span>
+            <span class="brand-sub">AI FARM TECH</span>
+          </span>
+        </a>
+        <nav class="footer-links" aria-label="바로가기">
+          <a href="../../articles/">인삼 이야기</a>
+          <a href="../../meongsam/">멍삼연구소</a>
+          <a href="https://onyeon.ai-farm-tech.com/">온연</a>
+          <a href="../../privacy/">개인정보처리방침</a>
+        </nav>
+      </div>
+      <div class="footer-info">
+        <span data-company="name"><b>상호</b><span data-value>AI팜테크</span></span>
+        <span data-company="ceo"><b>대표</b><span data-value>탁요한</span></span>
+        <span data-company="bizNo" data-optional hidden><b>사업자등록번호</b><span data-value></span></span>
+        <span data-company="address"><b>주소</b><span data-value>전북특별자치도 진안군 진안읍</span></span>
+        <span data-company="email"><b>이메일</b><span data-value>ceotak@ai-farm-tech.com</span></span>
+      </div>
+      <p class="copyright">© <span data-year>2026</span> AI FARM TECH. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/config.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

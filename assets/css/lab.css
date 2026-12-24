@@ -82,7 +82,8 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; }
 .nav .nav-cta { background: var(--ink); border-radius: var(--radius-sm); }
 .nav .nav-cta:hover { background: var(--green); }
 .nav .nav-shop { border-radius: var(--radius-sm); }
-@media (min-width: 1041px) and (max-width: 1200px) { .nav a { padding-inline: 9px; font-size: 15px; } }
+@media (min-width: 1041px) { .nav a { white-space: nowrap; padding-inline: 9px; font-size: 15px; } }
+@media (min-width: 1041px) and (max-width: 1140px) { .nav a { padding-inline: 6px; font-size: 14px; } .nav .nav-cta { padding-inline: 12px; } }
 
 /* ---------- 히어로: 글 + 연구 사진 ---------- */
 .lab-hero { background-color: #fff; border-bottom: 1px solid var(--line); overflow: hidden; }
@@ -174,8 +175,7 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; }
   background: radial-gradient(closest-side, rgba(111, 216, 168, 0.16), transparent);
 }
 .lab-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.lab-step { background: var(--ink-2); border: 1px solid var(--line-ink); border-radius: var(--radius); padding: 10px 10px 24px; }
-.lab-step img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; margin-bottom: 18px; }
+.lab-step { background: var(--ink-2); border: 1px solid var(--line-ink); border-radius: var(--radius); padding: 24px 10px; }
 .lab-step .code, .lab-step h3, .lab-step p { padding-inline: 10px; }
 .code { display: block; font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; color: var(--signal); margin-bottom: 8px; }
 .lab-step h3 { font-size: 21px; margin-bottom: 6px; }
@@ -183,7 +183,6 @@ h1, h2, h3, h4 { letter-spacing: -0.03em; }
 @media (max-width: 1040px) { .lab-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) {
   .lab-steps { grid-template-columns: 1fr; }
-  .lab-step img { aspect-ratio: 16 / 10; }
 }
 
 .chroma {

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>진세노사이드와 HPLC 분석표 읽는 법 | AI팜테크</title>
+  <meta name="description" content="인삼 사포닌인 진세노사이드의 이름과 두 계열, HPLC의 원리, 크로마토그램과 mg/g 읽는 법, 분석표끼리 견줄 때 살필 것을 정리했습니다.">
+  <link rel="canonical" href="https://ai-farm-tech.com/articles/ginsenoside/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI팜테크">
+  <meta property="og:title" content="진세노사이드와 HPLC 분석표 읽는 법">
+  <meta property="og:description" content="인삼 사포닌인 진세노사이드의 이름과 두 계열, HPLC의 원리, 크로마토그램과 mg/g 읽는 법, 분석표끼리 견줄 때 살필 것을 정리했습니다.">
+  <meta property="og:url" content="https://ai-farm-tech.com/articles/ginsenoside/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://ai-farm-tech.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI팜테크, 인삼 한 뿌리를 선으로 그린 그림">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../assets/img/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <style>
+    .legal { max-width: 760px; }
+    .legal h1 { font-size: clamp(30px, 4.4vw, 44px); font-weight: 800; }
+    .legal h2 { font-size: 21px; font-weight: 800; margin: 44px 0 12px; }
+    .legal p, .legal li { font-size: 16.5px; line-height: 1.8; }
+    .legal p { margin: 10px 0 0; }
+    .legal ul { margin: 10px 0 0; padding-left: 20px; list-style: disc; }
+    .legal li + li { margin-top: 6px; }
+    .legal a { color: var(--green-text); text-decoration: underline; text-underline-offset: 3px; }
+    .legal .when { color: var(--muted); font-size: 15px; margin-top: 14px; }
+    .legal dl { margin: 12px 0 0; }
+    .legal dt { font-weight: 700; margin-top: 16px; }
+    .legal dd { margin: 4px 0 0; font-size: 16px; line-height: 1.75; color: var(--muted); }
+    .legal .src { font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+    .legal .list h2 { margin-top: 32px; }
+    .legal .compare-scroll { margin-top: 18px; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"진세노사이드와 HPLC 분석표 읽는 법","description":"인삼 사포닌인 진세노사이드의 이름과 두 계열, HPLC의 원리, 크로마토그램과 mg/g 읽는 법, 분석표끼리 견줄 때 살필 것을 정리했습니다.","inLanguage":"ko-KR","image":"https://ai-farm-tech.com/assets/img/og-image.png","datePublished":"2026-12-24","dateModified":"2026-12-24","mainEntityOfPage":"https://ai-farm-tech.com/articles/ginsenoside/","author":{"@id":"https://ai-farm-tech.com/#organization","@type":"Organization","name":"AI팜테크"},"publisher":{"@id":"https://ai-farm-tech.com/#organization","@type":"Organization","name":"AI팜테크"}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../" aria-label="AI팜테크 홈">
+        <img src="../../assets/img/mark.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name"><b>AI</b>팜테크</span>
+          <span class="brand-sub">AI FARM TECH</span>
+        </span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="주 메뉴">
+        <a href="../../">홈</a>
+        <a href="../../articles/">인삼 이야기</a>
+        <a href="../../meongsam/">멍삼연구소</a>
+        <a class="nav-cta" href="../../#contact">도입 상담</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="메뉴 열기"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <article class="legal">
+          <h1>진세노사이드와 HPLC 분석표 읽는 법</h1>
+          <p class="when">AI팜테크 · 2026년 12월 24일</p>
+
+          <h2>진세노사이드는 인삼의 사포닌입니다</h2>
+          <p>진세노사이드는 인삼에 들어 있는 사포닌을 부르는 이름입니다. 물과 잘 섞이지 않는 뼈대에 포도당 같은 당이 몇 개 붙은 모양입니다. 당이 어디에 몇 개 붙느냐에 따라 서로 다른 진세노사이드가 됩니다.</p>
+          <p>한 가지 물질이 아니라 여러 물질의 묶음입니다. 2019년에 나온 한 논문은 인삼속 식물에서 확인된 사포닌이 100가지가 넘는다고 정리했습니다.</p>
+          <p>분석표는 이 가운데 몇 가지만 골라 잽니다. 그래서 합계를 볼 때는 무엇을 더했는지부터 봅니다. 이 글을 쓰며 살펴본 논문 가운데에도 7종을 더한 것과 8종을 더한 것이 있었습니다. 더한 성분이 다르면 합계의 뜻도 다릅니다.</p>
+
+          <h2>Rb1, Rg1이라는 이름과 두 계열</h2>
+          <p>Rb1, Rc, Re 같은 이름은 성분을 처음 나누던 방법에서 왔습니다. 얇은 판에 인삼 추출액을 찍고 용매가 스며 올라가게 하면 성분마다 움직이는 거리가 다릅니다. 그 거리의 차례대로 알파벳을 붙였습니다. 알파벳이 앞선다고 더 많거나 더 좋다는 뜻은 아닙니다.</p>
+          <p>많이 재는 진세노사이드는 PPD와 PPT 두 계열로 나뉩니다. Rg1, Re, Rf는 뼈대의 6번 탄소 자리에 당이 붙어 있고 PPT에 듭니다. Rb1, Rb2, Rc, Rd, Rg3는 그 자리에 당이 없고 PPD에 듭니다.</p>
+          <p>Rg1과 Rg3처럼 이름이 비슷해도 계열은 다를 수 있습니다. Ro처럼 두 계열에 들지 않는 것도 있습니다.</p>
+          <p>AI팜테크가 분석 대상으로 적어 둔 7종은 PPT 3종(Rg1, Re, Rf)과 PPD 4종(Rb1, Rc, Rb2, Rd)입니다.</p>
+
+          <h2>HPLC는 섞인 성분을 시간 차이로 나눕니다</h2>
+          <p>HPLC는 고성능 액체 크로마토그래피의 영어 이름을 줄인 말입니다. 액체에 녹은 여러 성분을 하나씩 떼어 내어 재는 방법입니다.</p>
+          <p>먼저 인삼 가루를 물 섞은 메탄올 같은 용매에 넣어 성분을 녹여 냅니다. 이 액을 조금 넣고 펌프로 높은 압력을 걸어 가는 관으로 밀어 보냅니다. 관 안에는 아주 작은 알갱이가 채워져 있습니다. 식품의약품안전처가 공개한 인삼 규격 자료는 안지름 4.6mm, 길이 15cm인 관에 5μm 알갱이를 채워 쓰도록 적고 있습니다.</p>
+          <p>성분마다 알갱이에 붙으려는 정도가 다릅니다. 약하게 붙는 성분은 먼저 빠져나오고, 강하게 붙는 성분은 늦게 나옵니다.</p>
+          <p>관 끝에는 검출기가 있습니다. 진세노사이드를 잴 때는 파장 203nm의 자외선을 비추는 방식이 많이 쓰입니다. 성분이 지나가며 빛을 흡수하면 그 세기가 신호로 남습니다.</p>
+
+          <h2>크로마토그램은 위치와 넓이를 봅니다</h2>
+          <p>검출기의 신호를 시간 순서로 그린 그래프가 크로마토그램입니다. 가로축은 시료를 넣은 뒤 흐른 시간이고 단위는 보통 분입니다. 세로축은 검출기가 읽은 신호의 세기입니다. AU나 mAU라고 적혀 있으면 빛을 흡수한 정도를 나타냅니다.</p>
+          <p>성분 하나가 나올 때마다 봉우리가 하나 생깁니다. 봉우리의 위치는 어떤 성분인지 알려 주는 단서이고, 봉우리의 넓이는 그 양을 셈하는 데 씁니다.</p>
+          <p>시료를 넣은 때부터 봉우리 꼭대기까지 걸린 시간을 머무름 시간이라고 합니다. 이 시간은 성분마다 정해진 고유한 값이 아닙니다. 어떤 홍삼 분석에서는 Rg1이 15.8분, Rb1이 41.3분에 나왔고, 다른 연구에서는 18.4분과 45.4분에 나왔습니다. 관이나 용매, 흐르는 속도가 바뀌면 시간도 달라집니다. 식품의약품안전처 자료는 Rg1이 25분쯤 나오도록 흐르는 속도를 맞추라고 적고 있습니다.</p>
+          <p>봉우리가 서로 떨어져 있는지도 봅니다. 앞의 홍삼 분석에서 Rg1과 Re는 1분도 벌어지지 않았습니다. 두 봉우리가 겹치면 넓이를 제대로 나눌 수 없습니다. 그래서 식품의약품안전처 자료는 Rg1과 Re의 분리도를 1.5 이상으로 정해 두었습니다. 분리도는 두 봉우리의 시간 차이를 봉우리의 평균 폭으로 나눈 값입니다. 1.5이면 넓이가 같은 두 봉우리가 거의 겹치지 않습니다.</p>
+
+          <h2>표준품이 있어야 이름과 양을 정할 수 있습니다</h2>
+          <p>그래프만 보아서는 어느 봉우리가 Rg1인지 알 수 없습니다. 그래서 성분과 양을 이미 아는 표준품을 같은 조건으로 함께 잽니다. 나오는 시간이 맞으면 이름을 붙이고, 넓이를 견주어 양을 셈합니다.</p>
+          <p>쉬운 예를 들겠습니다. 1mL에 0.10mg이 든 표준액의 넓이가 1,000이고 시료액의 넓이가 800이라면, 시료액에는 1mL에 0.08mg이 들어 있다고 봅니다. 농도를 여러 단계로 만든 표준액으로 기준선을 먼저 그려 두고 셈하기도 합니다.</p>
+          <p>표준품은 성분마다 따로 있어야 합니다. 같은 농도라도 성분에 따라 봉우리 넓이가 다르기 때문입니다. 2009년 한 연구의 기준선을 보면 Rb1의 기울기는 Rg1의 약 70%였습니다. 그러니 서로 다른 성분의 봉우리 크기를 눈으로 견주어 많고 적음을 말하면 틀리기 쉽습니다.</p>
+          <p>표준품의 순도도 살핍니다. 사포닌 표준품은 인삼에서 얻기 때문에 만든 회사가 다르거나 제조 번호가 다르면 순도도 다를 수 있습니다. 분석표에 표준품의 출처와 순도가 적혀 있으면 값을 믿을 근거가 하나 늘어납니다.</p>
+
+          <h2>mg/g은 무엇의 1g인지부터 확인합니다</h2>
+          <p>mg/g은 시료 1g에 그 성분이 몇 mg 들어 있는지를 나타냅니다. %로 적힌 표와 견주려면 1%를 10mg/g으로 바꾸면 됩니다. 식품의약품안전처 자료의 인삼 규격은 Rg1 0.10% 이상, Rb1 0.20% 이상입니다. mg/g으로 바꾸면 각각 1mg/g과 2mg/g입니다. 2023년에 개정된 인삼산업법 시행규칙의 검사기준도 흑삼을 뺀 인삼류에 같은 숫자를 씁니다.</p>
+          <p>식품의약품안전처 규격에는 '환산한 건조물에 대하여'라는 조건이 붙어 있습니다. 물기를 뺀 마른 무게로 고쳐 셈한다는 뜻입니다.</p>
+          <p>이 조건이 중요한 까닭은 물의 양 때문입니다. 갓 캔 인삼인 수삼은 수분이 70~75% 정도입니다. 수분이 75%인 수삼 1g에서 마른 부분은 0.25g입니다. 수삼 1g에 5mg이 들었다면 마른 무게 1g에는 20mg이 든 셈입니다. 같은 뿌리인데 숫자는 네 배로 보입니다. 여기 쓴 5mg과 20mg은 계산을 보이려고 든 예이며 측정값이 아닙니다.</p>
+          <p>말린 인삼에도 물이 조금 남아 있습니다. 한 연구에서 백삼의 수분은 5.33%, 홍삼은 7.27%였습니다. 그래서 마른 무게로 고친 값인지, 말린 가루를 그대로 달아 잰 값인지도 확인합니다.</p>
+          <p>추출물은 또 다릅니다. 추출물 1g에는 인삼 1g보다 많은 양에서 녹아 나온 성분이 모여 있습니다. 홍삼을 80% 에탄올로 추출한 한 연구에서는 원료 무게의 28.0%가 추출물로 남았습니다. 이 비율로 셈하면, 추출물 1g에 20mg이 들었을 때 원료 홍삼 1g에서는 5.6mg이 녹아 나온 셈입니다. 이 20mg도 계산을 위한 예입니다.</p>
+
+          <h2>부위, 나이, 가공에 따라 값이 달라집니다</h2>
+          <p>아래 표는 6년근 다섯 품종을 부위별로 나누어 말린 뒤 잰 2008년 연구의 값입니다. 다섯 품종 가운데 가장 낮은 값과 가장 높은 값을 옮겼습니다. 이 논문에는 어떤 성분을 더했는지 적혀 있지 않습니다. 그래서 이 표는 부위끼리 견주는 데만 쓰는 것이 좋습니다.</p>
+          <div class="compare-scroll">
+            <table class="compare-table">
+              <thead><tr><th scope="col">부위</th><th scope="col">가장 낮은 품종 (mg/g)</th><th scope="col">가장 높은 품종 (mg/g)</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">뇌두 (뿌리 머리)</th><td data-label="가장 낮은 품종 (mg/g)">13.7 (천풍)</td><td data-label="가장 높은 품종 (mg/g)">27.6 (연풍)</td></tr>
+                <tr><th scope="row">주근 (몸통)</th><td data-label="가장 낮은 품종 (mg/g)">4.6 (선풍)</td><td data-label="가장 높은 품종 (mg/g)">10.4 (고풍)</td></tr>
+                <tr><th scope="row">지근 (굵은 곁뿌리)</th><td data-label="가장 낮은 품종 (mg/g)">6.4 (천풍)</td><td data-label="가장 높은 품종 (mg/g)">17.4 (고풍)</td></tr>
+                <tr><th scope="row">세근 (가는 뿌리)</th><td data-label="가장 낮은 품종 (mg/g)">17.5 (천풍)</td><td data-label="가장 높은 품종 (mg/g)">55.2 (고풍)</td></tr>
+                <tr><th scope="row">뿌리 전체</th><td data-label="가장 낮은 품종 (mg/g)">8.0 (천풍)</td><td data-label="가장 높은 품종 (mg/g)">18.9 (고풍)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>같은 품종 안에서도 세근의 값은 주근의 약 3배에서 12배였습니다. 어느 부위를 쟀는지 모르면 숫자의 높고 낮음을 말하기 어렵습니다.</p>
+          <p>나이는 결과가 한 가지로 모이지 않습니다. 중국 랴오닝성의 인삼을 잰 연구에서는 Ro를 포함한 주근의 8종 합계가 1년생 16.27mg/g에서 4년생 23.48mg/g으로 늘었고, 그 뒤 8년생까지는 24mg/g대에 머물렀습니다. 4·5·6년근 백삼 35점을 잰 다른 연구에서는 Rb1과 Rg1 모두 나이에 따른 뚜렷한 차이가 없었습니다. 오히려 같은 나이 안에서 가장 높은 값이 가장 낮은 값의 두 배를 넘었습니다.</p>
+          <p>가공도 값을 바꿉니다. 4년근 수삼을 뿌리마다 세로로 갈라 한쪽은 백삼으로, 다른 쪽은 홍삼으로 만든 연구가 있습니다. Rg1은 백삼 2.81mg/g, 홍삼 2.35mg/g이었고, Rb1은 백삼 2.68mg/g, 홍삼 4.56mg/g이었습니다. Rg3는 백삼에서 나오지 않았고 홍삼에서 0.25mg/g이 나왔습니다.</p>
+          <p>홍삼의 Rb1이 더 높게 나온 까닭도 이 연구에 나옵니다. 백삼에는 Rb1에 말론산이 붙은 말로닐 Rb1이 따로 있는데, 찌고 말리는 동안 말론산 부분이 떨어져 Rb1으로 바뀝니다. 말로닐 Rb1은 백삼 3.30mg/g, 홍삼 0.58mg/g이었습니다.</p>
+          <p>그렇다고 열을 오래 줄수록 Rb1이 느는 것은 아닙니다. 수삼을 물에 넣어 80°C 정도로 달이며 그 액을 잰 다른 실험에서는 24시간이 지나자 Rb1과 Rg1이 더 검출되지 않았고 Rg3는 크게 늘었습니다.</p>
+
+          <h2>두 분석표를 나란히 놓을 때 살필 것</h2>
+          <p>시료가 같은 종류인지 봅니다. 부위, 나이, 품종, 가공 방법이 적혀 있어야 합니다. 주근의 값과 세근이 섞인 값은 바로 견줄 수 없습니다.</p>
+          <p>무게의 기준을 맞춥니다. 수삼 무게인지, 마른 무게인지, 추출물 무게인지에 따라 숫자가 몇 배씩 달라집니다.</p>
+          <p>더한 성분을 맞춥니다. 몇 종을 쟀는지, 말로닐 진세노사이드를 넣었는지 확인합니다. 합계보다 Rb1, Rg1처럼 이름이 같은 성분끼리 견주는 편이 안전합니다.</p>
+          <p>재는 방법을 봅니다. 성분을 녹여 내는 용매와 방법이 다르면 같은 인삼에서도 합계가 달라집니다. 가능하면 같은 곳에서 같은 방법으로 잰 값을 씁니다.</p>
+          <p>시료를 몇 개 쟀는지도 봅니다. 제조사, 등급, 크기가 다른 홍삼 100개를 조사한 자료에서는 Rg1, Re, Rb1을 더한 값의 최고치가 최저치의 5.6배 수준이었습니다. 인삼은 하나하나의 차이가 커서 한두 개의 값으로 전체를 말하기 어렵습니다.</p>
+          <p>이 기준은 AI팜테크의 숫자에도 똑같이 적용됩니다. 노지 대비 3~5배라는 함량은 아직 목표입니다. 목표에 닿았는지 말하려면 부위와 나이, 무게 기준, 잰 성분, 분석 방법을 맞춘 노지 인삼의 값이 옆에 함께 있어야 합니다.</p>
+
+          <h2>참고한 자료</h2>
+          <ul class="src">
+            <li><a href="https://www.mfds.go.kr/files/upload/herbmed/photo_data/KP_123.pdf" target="_blank" rel="noopener">식품의약품안전처, 인삼(Ginseng Radix) 생약 규격 자료 KP_123 (문서에 개정 연도 표시 없음)</a></li>
+            <li><a href="https://www.law.go.kr/flDownload.do?gubun=&amp;flSeq=126146527&amp;bylClsCd=110201" target="_blank" rel="noopener">국가법령정보센터, 인삼산업법 시행규칙 [별표 3의2] 검사의 기준·방법 (2023. 3. 16. 개정)</a></li>
+            <li><a href="https://www.mdpi.com/1420-3049/24/13/2443" target="_blank" rel="noopener">Shi, Zeng, Wong (2019), Chemical Structures and Pharmacological Profiles of Ginseng Saponins, Molecules 24(13), 2443</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO201026833853017.pdf" target="_blank" rel="noopener">손현주 (2010), 인삼의 사포닌성분 함량 조사 연구에 있어서 몇 가지 문제, 고려인삼연구와산업 4(1), 3-6</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO200914852872162.pdf" target="_blank" rel="noopener">홍희도 외 (2009), HPLC를 이용한 고려인삼 중 진세노사이드 Rb1, Rf 및 Rg1의 신속분석 방법 개발, J. Ginseng Res. 33(1), 8-12</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO201332479509178.pdf" target="_blank" rel="noopener">Kim 외 (2013), A new validated analytical method for the quality control of red ginseng products, J. Ginseng Res. 37(4), 475-482</a></li>
+            <li><a href="https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/12%3A_Chromatographic_and_Electrophoretic_Methods/12.05%3A_High-Performance_Liquid_Chromatography" target="_blank" rel="noopener">David Harvey, Analytical Chemistry 2.1, 12.5 High-Performance Liquid Chromatography (LibreTexts)</a></li>
+            <li><a href="https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/12%3A_Chromatographic_and_Electrophoretic_Methods/12.02%3A_General_Theory_of_Column_Chromatography" target="_blank" rel="noopener">David Harvey, Analytical Chemistry 2.1, 12.2 General Theory of Column Chromatography (LibreTexts)</a></li>
+            <li><a href="https://chem.libretexts.org/Courses/University_of_California_Davis/CHE_115:_Instrumental_Analysis_-_Lab_Manual/Lab_2:_High_Performance_Liquid_Chromatography" target="_blank" rel="noopener">UC Davis CHE 115, Lab 2: High Performance Liquid Chromatography (LibreTexts)</a></li>
+            <li><a href="https://nongup.gg.go.kr/wp-content/uploads/sites/2/2013/08/201305040916623001.pdf" target="_blank" rel="noopener">경기도농업기술원 소득자원연구소, 6년근 수삼 수출 안전유통을 위한 포장 방법 개발, 2012년도 시험연구보고서</a></li>
+            <li><a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788990" target="_blank" rel="noopener">농촌진흥청 보도자료 (2026. 11. 12.), 대한민국 정책브리핑</a></li>
+            <li><a href="https://www.koreascience.or.kr/article/JAKO201612460476071.pdf" target="_blank" rel="noopener">오명환 외 (2016), 백삼 및 홍삼의 이화학적 특성 및 말로닐 진세노사이드 함량 비교, 생약학회지 47(1), 84-91</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO200930858709285.pdf" target="_blank" rel="noopener">공연희 외 (2009), Ascorbic acid 및 citric acid 처리에 따른 홍삼추출물의 페놀성 성분 및 ginsenoside 함량 변화, J. Ginseng Res. 33(3), 194-198</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO200817963246212.pdf" target="_blank" rel="noopener">안인옥 외 (2008), 인삼 신품종의 뿌리부위별 진세노사이드 함량 및 패턴비교, J. Ginseng Res. 32(1), 15-18</a></li>
+            <li><a href="https://www.mdpi.com/1420-3049/19/11/17381/htm" target="_blank" rel="noopener">Zhang 외 (2014), Tissue-Specific Distribution of Ginsenosides in Different Aged Ginseng and Antioxidant Activity of Ginseng Leaf, Molecules 19(11), 17381-17399</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO201833469090411.page" target="_blank" rel="noopener">남기열 외 (2018), 지역별, 연근별 가공백삼의 품질과 지표 성분의 변이, 한국약용작물학회지 26(5), 408-416 (초록)</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO200804748557002.page?lang=ko" target="_blank" rel="noopener">김금숙 외 (2008), 인삼의 진세노사이드 분석을 위한 추출 및 전처리법, 한국약용작물학회지 16(6), 446-454 (초록)</a></li>
+            <li><a href="https://koreascience.kr/article/JAKO201730049558900.pdf" target="_blank" rel="noopener">이재범 외 (2017), 건삼류 생약의 인삼사포닌 성분 비교, 생약학회지 48(3), 255-259</a></li>
+          </ul>
+
+          <h2>이어서 읽기</h2>
+          <ul>
+            <li><a href="../replant/">인삼은 왜 같은 밭에 다시 심기 어려울까</a></li>
+            <li><a href="../aeroponics/">뿌리에 양분을 뿌려 키우는 분무경(에어로포닉스), 원리와 약점</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="../../" aria-label="AI팜테크 홈">
+          <img src="../../assets/img/mark.svg" alt="" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-name"><b>AI</b>팜테크</span>
+            <span class="brand-sub">AI FARM TECH</span>
+          </span>
+        </a>
+        <nav class="footer-links" aria-label="바로가기">
+          <a href="../../articles/">인삼 이야기</a>
+          <a href="../../meongsam/">멍삼연구소</a>
+          <a href="https://onyeon.ai-farm-tech.com/">온연</a>
+          <a href="../../privacy/">개인정보처리방침</a>
+        </nav>
+      </div>
+      <div class="footer-info">
+        <span data-company="name"><b>상호</b><span data-value>AI팜테크</span></span>
+        <span data-company="ceo"><b>대표</b><span data-value>탁요한</span></span>
+        <span data-company="bizNo" data-optional hidden><b>사업자등록번호</b><span data-value></span></span>
+        <span data-company="address"><b>주소</b><span data-value>전북특별자치도 진안군 진안읍</span></span>
+        <span data-company="email"><b>이메일</b><span data-value>ceotak@ai-farm-tech.com</span></span>
+      </div>
+      <p class="copyright">© <span data-year>2026</span> AI FARM TECH. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/config.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

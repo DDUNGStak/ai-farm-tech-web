@@ -133,20 +133,6 @@ button { font: inherit; color: inherit; }
 .btn--red-line:hover { border-color: var(--m-brown); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* ---------- 상단 공지 바 (멍삼연구소 연결) ---------- */
-.announce {
-  background: var(--m-cream); color: var(--m-brown); font-size: 14px; position: relative; z-index: 51;
-  border-bottom: 1px solid #f0dcc6;
-}
-.announce a {
-  display: flex; align-items: center; justify-content: center; gap: 10px;
-  min-height: 38px; padding: 6px var(--gutter); text-align: center;
-}
-.announce img { width: 22px; height: 22px; border-radius: 50%; background: #fff; }
-.announce strong { font-weight: 800; color: var(--m-red); }
-.announce .arrow { opacity: 0.85; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
-.announce a:hover .arrow { opacity: 1; }
-
 /* ---------- 헤더 (흰 배경 고정) ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50; height: var(--header-h);
@@ -376,6 +362,8 @@ button { font: inherit; color: inherit; }
   .compare-table tbody th { white-space: normal; padding: 12px 18px; font-size: 15px; }
   .compare-table td { padding: 12px 18px; border-bottom: 0; }
   .compare-table td.base { border-bottom: 1px solid var(--line); }
+  .compare-table tbody tr:last-child th,
+  .compare-table tbody tr:last-child td:not(:last-child) { border-bottom: 1px solid var(--line); }
   .compare-table td::before {
     content: attr(data-label); display: block; font-size: 12px; font-weight: 700;
     letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px;
